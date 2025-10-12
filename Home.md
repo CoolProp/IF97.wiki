@@ -18,6 +18,7 @@ Although the IAPWS-IF97 standard is fairly well implemented at this point, enhan
 * [[Collaborating: git development workflow|Collaborating:-git-development-workflow]]  
 * [Information for Developers](http://www.coolprop.org/develop/index.html) of [**CoolProp**](http://www.coolprop.org)  
 * [[Coding Guidelines|Coding Guidelines]]
+* [[IAPWS-IF97 Verification Tables]]
 
 # Frequently Asked Questions  
 
